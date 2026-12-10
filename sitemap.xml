@@ -970,6 +970,14 @@
     </image:image>
   </url>
   <url>
+    <loc>https://agdistys.github.io/Schemas/Intersectionnalite%CC%81s_V2.webp</loc>
+    <lastmod>2026-12-10T11:04:34+01:00</lastmod>
+    <image:image>
+      <image:loc>https://agdistys.github.io/Schemas/Intersectionnalite%CC%81s_V2.webp</image:loc>
+      <image:caption>Intersectionnalités_V2.webp</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://agdistys.github.io/Schemas/LOIS%20DE%20LA%20VIE/Amour%20La%20Vie.png</loc>
     <lastmod>2026-07-17T00:25:12+02:00</lastmod>
     <image:image>
@@ -2151,6 +2159,14 @@
     <image:image>
       <image:loc>https://agdistys.github.io/Schemas/Societe/violence%20et%20respect.png</image:loc>
       <image:caption>violence et respect.png</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agdistys.github.io/Schemas/roue%20des%20privileges_V2.webp</loc>
+    <lastmod>2026-12-10T11:04:34+01:00</lastmod>
+    <image:image>
+      <image:loc>https://agdistys.github.io/Schemas/roue%20des%20privileges_V2.webp</image:loc>
+      <image:caption>roue des privileges_V2.webp</image:caption>
     </image:image>
   </url>
 </urlset>
