@@ -1930,6 +1930,14 @@
     </image:image>
   </url>
   <url>
+    <loc>https://agdistys.github.io/Schemas/Societe/Intersectionnalite%CC%81s_V2.webp</loc>
+    <lastmod>2026-12-10T10:31:31+01:00</lastmod>
+    <image:image>
+      <image:loc>https://agdistys.github.io/Schemas/Societe/Intersectionnalite%CC%81s_V2.webp</image:loc>
+      <image:caption>Intersectionnalités_V2.webp</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://agdistys.github.io/Schemas/Societe/Justice%20%26%20Impunite%CC%81.webp</loc>
     <lastmod>2025-09-12T15:54:53+02:00</lastmod>
     <image:image>
@@ -2111,6 +2119,14 @@
     <image:image>
       <image:loc>https://agdistys.github.io/Schemas/Societe/la%20vie%20est%20un%20jeu.png</image:loc>
       <image:caption>la vie est un jeu.png</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agdistys.github.io/Schemas/Societe/roue%20des%20privileges_V2.webp</loc>
+    <lastmod>2026-12-10T10:31:31+01:00</lastmod>
+    <image:image>
+      <image:loc>https://agdistys.github.io/Schemas/Societe/roue%20des%20privileges_V2.webp</image:loc>
+      <image:caption>roue des privileges_V2.webp</image:caption>
     </image:image>
   </url>
   <url>
